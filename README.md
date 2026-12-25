@@ -1,4 +1,6 @@
 # Lumi App Finder MCP
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-alice51849-lumi-mcp-571a4301/badge.svg)](https://www.tensorblock.co/mcp/servers/github-alice51849-lumi-mcp-571a4301)
+
 
 Lumi App Finder gives AI assistants one read-only tool for matching a user's
 task or buyer need to a verified live Lumi Studio iOS app.
